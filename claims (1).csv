@@ -1,0 +1,101 @@
+claim_id,policy_type,claim_amount,incident_date,filed_date,documents,description
+CLM001,Health,12500,2026-07-02,2026-07-04,Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM002,Health,8500,2026-09-13,2026-09-25,Hospital Bill; Discharge Summary; Medical Report,Claim submitted for treatment and hospital expenses.
+CLM003,Motor,115000,2026-08-14,2026-08-15,Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM004,Motor,12500,2026-11-12,2026-11-27,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM005,Motor,37500,2026-06-06,2026-06-26,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM006,Home,37500,2026-11-24,2026-12-08,Property Proof; Repair Estimate,Property damage reported following an unexpected incident.
+CLM007,Health,24000,2026-11-20,2026-11-24,Discharge Summary; Medical Report,Claim submitted for treatment and hospital expenses.
+CLM008,Motor,115000,2026-04-05,2026-04-19,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM009,Motor,115000,2026-04-17,2026-05-06,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM010,Home,115000,2026-02-22,2026-03-13,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM011,Motor,52000,2026-07-02,2026-07-04,Vehicle Registration Certificate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM012,Motor,37500,2026-01-05,2026-01-12,Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM013,Motor,78000,2026-12-08,2026-12-16,,Vehicle collision damage reported on the stated incident date.
+CLM014,Motor,78000,2026-05-02,2026-05-02,Driving Licence; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM015,Motor,37500,2026-01-06,2026-01-25,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM016,Health,24000,2026-03-23,2026-03-30,Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM017,Health,78000,2026-10-27,2026-11-13,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM018,Health,12500,2026-02-16,2026-02-28,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM019,Motor,115000,2026-05-25,2026-05-31,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM020,Home,8500,2026-11-11,2026-11-23,Incident Report,Property damage reported following an unexpected incident.
+CLM021,Motor,24000,2026-09-25,2026-09-29,Driving Licence; Vehicle Registration Certificate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM022,Home,52000,2026-02-15,2026-02-17,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM023,Motor,8500,2026-04-01,2026-04-04,Driving Licence; Vehicle Registration Certificate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM024,Home,115000,2026-06-07,2026-06-07,Property Proof; Repair Estimate; Photographs,Property damage reported following an unexpected incident.
+CLM025,Health,78000,2026-12-16,2026-12-29,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM026,Health,78000,2026-05-19,2026-05-26,Hospital Bill; Discharge Summary; Prescription,Claim submitted for treatment and hospital expenses.
+CLM027,Home,37500,2026-07-26,2026-08-13,Property Proof; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM028,Health,78000,2026-12-26,2026-12-24,Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM029,Health,115000,2026-06-07,2026-06-17,Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM030,Home,37500,2026-02-26,2026-03-06,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM031,Health,78000,2026-03-20,2026-03-23,Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM032,Motor,12500,2026-04-09,2026-04-19,Driving Licence; Vehicle Registration Certificate,Vehicle collision damage reported on the stated incident date.
+CLM033,Home,78000,2026-11-07,2026-11-08,Repair Estimate; Photographs,Property damage reported following an unexpected incident.
+CLM034,Home,78000,2026-07-17,2026-07-27,Property Proof; Repair Estimate; Incident Report,Property damage reported following an unexpected incident.
+CLM035,Home,115000,2026-05-04,2026-05-12,Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM036,Home,24000,2026-01-19,2026-01-24,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM037,Home,52000,2026-01-19,2026-01-27,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM038,Home,8500,2026-07-27,2026-08-14,Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM039,Home,8500,2026-06-13,2026-06-27,Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM040,Motor,12500,2026-02-16,2026-02-19,Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM041,Motor,24000,2026-10-20,2026-11-01,Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM042,Health,115000,2026-12-14,2026-12-12,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM043,Motor,12500,2026-01-28,2026-01-29,Driving Licence; Vehicle Registration Certificate,Vehicle collision damage reported on the stated incident date.
+CLM044,Motor,8500,2026-01-15,2026-01-20,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM045,Home,24000,2026-02-14,2026-03-01,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM046,Motor,37500,2026-02-21,2026-02-24,Driving Licence; Vehicle Registration Certificate; Repair Estimate,Vehicle collision damage reported on the stated incident date.
+CLM047,Health,12500,2026-04-14,2026-05-03,Hospital Bill; Discharge Summary; Prescription,Claim submitted for treatment and hospital expenses.
+CLM048,Motor,24000,2026-06-06,2026-06-20,Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM049,Motor,12500,2026-08-09,2026-08-21,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM050,Home,52000,2026-11-15,2026-11-15,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM051,Motor,78000,2026-07-16,2026-07-22,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM052,Home,24000,2026-08-18,2026-08-23,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM053,Motor,24000,2026-04-03,2026-04-15,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM054,Motor,37500,2026-09-25,2026-10-13,Driving Licence; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM055,Motor,12500,2026-04-27,2026-04-29,Driving Licence; Vehicle Registration Certificate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM056,Health,8500,2026-10-16,2026-10-25,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM057,Motor,78000,2026-04-27,2026-05-04,Driving Licence; Vehicle Registration Certificate; Repair Estimate,Vehicle collision damage reported on the stated incident date.
+CLM058,Home,8500,2026-11-13,2026-11-20,Repair Estimate,Property damage reported following an unexpected incident.
+CLM059,Home,78000,2026-12-21,2027-01-07,Property Proof; Incident Report,Property damage reported following an unexpected incident.
+CLM060,Health,24000,2026-11-14,2026-11-22,Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM061,Home,115000,2026-04-19,2026-05-01,Property Proof; Repair Estimate; Incident Report,Property damage reported following an unexpected incident.
+CLM062,Home,37500,2026-02-16,2026-03-06,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM063,Health,78000,2026-11-01,2026-10-31,Hospital Bill; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM064,Motor,52000,2026-10-17,2026-10-19,Driving Licence; Vehicle Registration Certificate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM065,Motor,37500,2026-01-12,2026-01-15,Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM066,Home,8500,2026-02-23,2026-03-14,Property Proof; Repair Estimate; Incident Report,Property damage reported following an unexpected incident.
+CLM067,Home,37500,2026-04-12,2026-04-26,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM068,Motor,52000,2026-07-10,2026-07-16,Driving Licence; Vehicle Registration Certificate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM069,Home,12500,2026-12-17,2026-12-31,Property Proof; Repair Estimate; Incident Report,Property damage reported following an unexpected incident.
+CLM070,Health,115000,2026-09-22,2026-10-09,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM071,Health,115000,2026-03-20,2026-03-24,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM072,Health,24000,2026-03-17,2026-03-16,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM073,Motor,78000,2026-08-18,2026-08-22,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM074,Health,24000,2026-11-15,2026-11-24,Hospital Bill; Prescription,Claim submitted for treatment and hospital expenses.
+CLM075,Health,52000,2026-10-20,2026-11-01,Hospital Bill; Discharge Summary; Prescription,Claim submitted for treatment and hospital expenses.
+CLM076,Health,12500,2026-07-12,2026-07-19,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM077,Motor,78000,2026-01-02,2025-12-31,Driving Licence; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM078,Health,8500,2026-05-18,2026-05-25,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM079,Motor,37500,2026-05-08,2026-05-17,Vehicle Registration Certificate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM080,Health,24000,2026-01-23,2026-02-11,Hospital Bill; Discharge Summary; Prescription,Claim submitted for treatment and hospital expenses.
+CLM081,Motor,8500,2026-11-17,2026-12-06,Driving Licence; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM082,Motor,52000,2026-03-03,2026-03-14,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM083,Health,12500,2026-04-28,2026-04-30,Hospital Bill; Discharge Summary; Prescription,Claim submitted for treatment and hospital expenses.
+CLM084,Home,8500,2026-07-18,2026-07-25,Property Proof; Repair Estimate; Incident Report,Property damage reported following an unexpected incident.
+CLM085,Home,52000,2026-08-06,2026-08-16,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM086,Motor,8500,2026-08-28,2026-09-14,Driving Licence; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM087,Home,78000,2026-03-18,2026-03-28,Property Proof; Repair Estimate; Photographs,Property damage reported following an unexpected incident.
+CLM088,Motor,12500,2026-08-27,2026-09-14,Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM089,Home,115000,2026-03-23,2026-04-04,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM090,Motor,52000,2026-07-14,2026-07-28,Repair Estimate,Vehicle collision damage reported on the stated incident date.
+CLM091,Motor,24000,2026-07-12,2026-07-29,Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM092,Health,78000,2026-03-28,2026-04-13,Hospital Bill; Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
+CLM093,Motor,37500,2026-01-02,2026-01-20,Driving Licence; Vehicle Registration Certificate; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM094,Home,12500,2026-11-18,2026-11-27,Property Proof; Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM095,Home,24000,2026-12-09,2026-12-29,Property Proof; Photographs,Property damage reported following an unexpected incident.
+CLM096,Motor,52000,2026-01-01,2026-01-02,Driving Licence; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM097,Home,115000,2026-05-21,2026-05-25,Repair Estimate; Incident Report; Photographs,Property damage reported following an unexpected incident.
+CLM098,Motor,8500,2026-04-13,2026-04-11,Driving Licence; Repair Estimate; Incident Report,Vehicle collision damage reported on the stated incident date.
+CLM099,Motor,52000,2026-04-25,2026-05-05,Driving Licence; Vehicle Registration Certificate; Repair Estimate,Vehicle collision damage reported on the stated incident date.
+CLM100,Health,78000,2026-05-08,2026-05-26,Discharge Summary; Medical Report; Prescription,Claim submitted for treatment and hospital expenses.
